@@ -1,0 +1,59 @@
+/* Define a cor do fundo e a cor do texto */
+body {
+  background-color: #f4f4f4;
+  color: #333;
+  font-family: Arial, sans-serif;
+
+  /* Define o tamanho máximo do currículo */
+  max-width: 800px;
+
+  /* Centraliza o currículo na tela */
+  margin: 0 auto;
+
+  /* Cria um espaço dentro da página */
+  padding: 20px;
+}
+
+/* Cria um espaço abaixo do nome */
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Estiliza os títulos das seções */
+h2 {
+  /* Coloca uma linha embaixo do título */
+  border-bottom: 1px solid #4a2294;
+
+  /* Cria um pequeno espaço antes da linha */
+  padding-bottom: 5px;
+
+  /* Cria um espaço entre as seções */
+  margin-top: 25px;
+}
+
+/* Cria espaço dentro dos parágrafos */
+p {
+  padding: 10px;
+}
+
+
+/* Deixa os links sem o sublinhado */
+a {
+  text-decoration: none;
+  color: #6577dd;
+}
+
+/* Muda a cor do link quando o mouse passa por cima */
+a:hover {
+  color: #081379;
+}
+
+/* Cria espaço dentro de cada item da lista */
+li {
+  padding: 2px;
+}
+
+/* coloca  linkedin e github para o lado*/
+ul {
+  padding: 30px;
+}
